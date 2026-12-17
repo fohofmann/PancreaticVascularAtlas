@@ -2,7 +2,7 @@
 
 We aim to extend [CURVAS-PDACVI](https://zenodo.org/records/17552201) with expert-reviewed 3D annotations of eight vessels relevant to pancreatic surgery. The atlas will document the course of each vessel and its relationship to the pancreatic tumor.
 
-[**Watch the 40-second demonstration**](https://raw.githubusercontent.com/fohofmann/PancreaticVascularAtlas/main/media/annotation-replay.mp4) · [Download MP4 (7.9 MiB)](https://github.com/fohofmann/PancreaticVascularAtlas/raw/refs/heads/main/media/annotation-replay.mp4) · [Annotator view](#annotator-view)
+[**Download the 40-second demonstration** (MP4, 7.9 MiB)](https://raw.githubusercontent.com/fohofmann/PancreaticVascularAtlas/main/media/annotation-replay.mp4) · [Annotator view](#annotator-view)
 
 [![A stroke along the right hepatic artery, the resulting contour and its position in a 3D reconstruction](media/replay-preview.jpg)](https://raw.githubusercontent.com/fohofmann/PancreaticVascularAtlas/main/media/annotation-replay.mp4)
 
