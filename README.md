@@ -2,17 +2,15 @@
 
 We aim to extend [CURVAS-PDACVI](https://zenodo.org/records/17552201) with expert-reviewed 3D annotations of eight vessels relevant to pancreatic surgery. The atlas will document the course of each vessel and its relationship to the pancreatic tumor.
 
-[**Download the 40-second demonstration** (MP4, 7.9 MiB)](https://raw.githubusercontent.com/fohofmann/PancreaticVascularAtlas/main/media/annotation-replay.mp4) · [Annotator view](#annotator-view)
+https://github.com/user-attachments/assets/719935ba-358f-4b59-90ea-1044eec0f2c8
 
-[![A stroke along the right hepatic artery, the resulting contour and its position in a 3D reconstruction](media/replay-preview.jpg)](https://raw.githubusercontent.com/fohofmann/PancreaticVascularAtlas/main/media/annotation-replay.mp4)
+[Download the 40-second replay (MP4, 7.9 MiB)](https://raw.githubusercontent.com/fohofmann/PancreaticVascularAtlas/main/media/annotation-replay.mp4)
 
-The video follows one development case from CT exploration to 3D reconstruction. At **00:19**, the agent refines the right hepatic artery. At **00:26**, it checks where two adjacent arterial contours overlap.
+The video follows one development case from CT exploration to 3D reconstruction. At **00:19**, the agent refines the right hepatic artery. The annotator below shows that same edit in green, alongside the tool request and activity timeline.
 
-## Annotator view
+![Annotator showing the right hepatic artery on a coronal CT section, the agent’s tool request and the session timeline](media/annotator.png)
 
-![Annotation dashboard showing the coronal CT, the right hepatic artery contour in green, the agent’s tool request and the session timeline](media/annotator.png)
-
-The screenshot shows the same edit as the video preview. Selecting an action on the timeline brings up the CT section the agent saw, the instruction it sent to nnInteractive and the resulting contour. Reviewers can scroll through neighboring sections to check how the vessel continues.
+Reviewers can select an action to see the CT section the agent saw and the resulting contour, then scroll through neighboring sections to check how the vessel continues.
 
 ## Planned atlas
 
