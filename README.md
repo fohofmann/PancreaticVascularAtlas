@@ -22,7 +22,15 @@ The project covers 109 CT examinations. We plan to compare a frontier AI agent a
 | Gastric and duodenal | Left gastric and gastroduodenal arteries |
 | Splenic | Splenic artery and splenic vein |
 
-**Research in progress.** We plan to release reviewed vessel masks, annotation guidelines and selected review tools. The demonstration shows preliminary model predictions on a separate public development scan. It does not show validated atlas labels or clinical results.
+**Research in progress.** The demonstration shows preliminary model predictions on a separate public development scan. It does not show validated atlas labels or clinical results.
+
+## Release and reuse
+
+We aim to share expert-reviewed vessel masks, annotation guidelines and selected review tools. We want researchers to be able to train segmentation models using the masks. The terms of any dataset release will specify whether and under what conditions training is permitted.
+
+We currently exclude annotations produced with the frontier agent, including expert-corrected versions, from training, validation and model selection for our local model.
+
+Any public release of annotations, guidelines, tools or model weights is subject to applicable data and model licenses, third-party terms and all required approvals.
 
 ## Software and image credits
 
